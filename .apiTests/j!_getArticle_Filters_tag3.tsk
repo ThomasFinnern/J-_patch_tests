@@ -1,0 +1,18 @@
+task:get
+/apiPath="v1/content/articles"
+// /apiPath="v1/content/articles?filter[tag][]=2&filter[tag][]=3&filter[tag_mode]=all"
+// active ->
+// /apiPath="v1/content/articles?filter%5Btag%5D%5B%5D=2&filter%5Btag%5D%5B%5D=3&filter%5Btag%5D%5B%5D=5&page%5Blimit%5D=20&page%5Boffset%5D=0"
+// /apiPath="v1/content/articles?filter%5Btag%5D%5B%5D=2&filter%5Btag%5D%5B%5D=5&filter%5Btag%5D%5B%5D=3&filter%5Btag_mode%5D=any&page%5Blimit%5D=20&page%5Boffset%5D=0"
+/baseUrl="http://127.0.0.1/jpatch_6_02/api/index.php"
+	// /joomlaTokenFile="d:\Entwickl\2026\_gitHub\xTokenFiles\token_joomla6x_patch.txt"
+/joomlaTokenAuto
+/isCreateAutoResponseFile=true
+
+// /urlQueryParam='filter[tag][]=2'
+// /urlQueryParam='filter[tag][]=3'
+/urlQueryParam='filter[tag][]=4'
+// /urlQueryParam='filter[tag_mode]=all'
+
+// /urlQueryParam='page[limit]=20'
+// /urlQueryParam='page[offset]=0'

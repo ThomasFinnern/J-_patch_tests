@@ -1,0 +1,7 @@
+Before:
+
+* Select one tag collects all article which has at least this tag
+* 'filter[tag_mode]=or' Did select tag 1 or tag 3 or any combination of them
+* 'filter[tag_mode]=any' Colects all articles with at least one tag
+
+
