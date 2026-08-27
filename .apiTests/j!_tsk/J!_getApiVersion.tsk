@@ -3,7 +3,7 @@ task:get
 /apiPath="v1/stat/cms_version"
     // /baseUrl="http://127.0.0.1/joomgallery5x_api/api/index.php"
 	// /baseUrl="http://127.0.0.1/api_6x/api/index.php"
-/baseUrlFile="d:\Entwickl\2026\_gitHub\J!_patch_tests\.apiTests\_baseUrls.txt"	
+/baseUrlFile="d:\Entwickl\2026\_gitHub\j!_patch_test\.apiTests\j!_tsk\_baseUrls.txt"	
     // /baseUrl="http://127.0.0.1/api_6x/api/index.php"
     // /joomlaTokenFile="d:\Entwickl\2026\_gitHub\xTokenFiles\token_joomla5x.txt"
 /joomlaTokenAuto

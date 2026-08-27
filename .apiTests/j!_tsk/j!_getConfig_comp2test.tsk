@@ -3,7 +3,7 @@ task:get
 	///joomlaTokenAuto
 /joomlaTokenFile="d:\Entwickl\2026\_gitHub\xTokenFiles\token_api_6x.txt"
 	// /baseUrl="http://127.0.0.1/api_6x/api/index.php"
-/baseUrlFile="d:\Entwickl\2026\_gitHub\J!_patch_tests\.apiTests\_baseUrls.txt"
+/baseUrlFile="d:\Entwickl\2026\_gitHub\j!_patch_test\.apiTests\j!_tsk\_baseUrls.txt"
     // /apiPath="v1/config/com_rsgallery2"
     // /joomlaTokenFile="d:\Entwickl\2026\_gitHub\xTokenFiles\token_joomla5x.txt"
 /isCreateAutoResponseFile=true
