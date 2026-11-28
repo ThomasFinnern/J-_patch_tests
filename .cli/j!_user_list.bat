@@ -1,9 +1,35 @@
 @ECHO OFF
-REM php cli/joomla.php list user
-REM CLS
+REM j!_user_list.bat
+REM
+CLS
 
-ECHO.
-ECHO --- php joomla.php user:list ---------------------
+REM Path for calling
+set ExePath=e:\wamp64\bin\php\php8.4.5\
+REM ECHO ExePath: "%ExePath%"
+
+if exist "%ExePath%php.exe" (
+    REM path known (WT)
+    ECHO ExePath: "%ExePath%"
+) else (
+    REM Direct call
+    ECHO PHP in path variable
+    set ExePath=
+)
+
+"%ExePath%php.exe" --version
+
+ECHO ----------------------------------------------
 ECHO.
 
-php joomla.php user:list
+echo --- "%ExePath%php.exe" joomla.php user:list %1
+"%ExePath%php.exe" joomla.php user:list %1
+
+GOTO :EOF
+
+REM ------------------------------------------
+REM Adds given argument to the already known command arguments
+:AddNextArg
+    Set NextArg=%*
+    Set CmdArgs=%CmdArgs% %NextArg%
+    ECHO  '%NextArg%'
+GOTO :EOF

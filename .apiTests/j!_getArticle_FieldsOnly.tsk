@@ -1,0 +1,15 @@
+task:get
+/apiPath="v1/content/articles/1"
+/baseUrl="http://127.0.0.1/jpatch_6_03/api/index.php"
+	// /joomlaTokenFile="d:\Entwickl\2026\_gitHub\xTokenFiles\token_joomla6x_patch.txt"
+/joomlaTokenAuto
+/isCreateAutoResponseFile=true
+
+
+// !!! its different !!! gets field types
+ 
+// /urlQueryParam='fields[articles]=title'
+// /urlQueryParam='fields=title'
+// /urlQueryParam='fields[]=title'
+/urlQueryParam='fields[attributes]=title'
+//?

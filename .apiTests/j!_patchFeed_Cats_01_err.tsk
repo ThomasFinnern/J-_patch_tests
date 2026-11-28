@@ -1,0 +1,11 @@
+task:patch
+/apiPath="v1/newsfeeds/feeds/1"
+/baseUrl="http://127.0.0.1/jpatch_6_03/api/index.php"
+	// /baseUrlFile="d:\Entwickl\2026\_gitHub\RSGallery2_J4_Dev\.apiTests\_baseUrls.txt"
+    // /joomlaTokenFile="d:\Entwickl\2026\_gitHub\xTokenFiles\token_joomla5x.txt"
+	// /joomlaTokenFile="d:\Entwickl\2026\_gitHub\xTokenFiles\token_api_6x.txt"
+/joomlaTokenAuto
+/isCreateAutoResponseFile=true
+
+/param='"secondary_categories": [ 8, 13]'
+
